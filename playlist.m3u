@@ -1,3 +1,133 @@
 #EXTM3U
-#EXTINF:-1,bTV
-https://cdn5.glebul.com/hls/btv-hd/index.m3u8?e=1798537849&hash=MTO4KDYDwBDoKUhHqXT8Tw
+#EXTINF:-1 group-title="Българска телевизия",BNT 1
+https://tv.masoko.net/live/bnt-1-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BNT 2
+https://tv.masoko.net/live/bnt-2/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BNT 3
+https://tv.masoko.net/live/bnt-3-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BNT 4
+https://tv.masoko.net/live/bnt-4/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",NOVA TV
+https://tv.masoko.net/live/nova-tv-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BTV
+https://tv.masoko.net/live/btv-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BTV ACTION
+https://tv.masoko.net/live/btv-action-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BTV CINEMA
+https://tv.masoko.net/live/btv-cinema-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BTV COMEDY
+https://tv.masoko.net/live/btv-comedy-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BTV STORY
+https://tv.masoko.net/live/btv-story-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BULGARIA ON AIR
+https://tv.masoko.net/live/bulgaria-on-air-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",CARTOON NETWORK
+https://tv.masoko.net/live/cartoon-network/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",CITY TV
+https://tv.masoko.net/live/city-tv-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",CODE FASHION TV
+https://tv.masoko.net/live/code-fashion-tv-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",DIEMA FAMILY
+https://tv.masoko.net/live/diema-family-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",DIEMA SPORT
+https://tv.masoko.net/live/diema-sport-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",DIEMA SPORT 2
+https://tv.masoko.net/live/diema-sport-2-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",DIEMA SPORT 3
+https://tv.masoko.net/live/diema-sport-3-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",DIEMA
+https://tv.masoko.net/live/diema-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",DISNEY CHANNEL
+https://tv.masoko.net/live/disney-channel/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",DISCOVERY CHANNEL
+https://tv.masoko.net/live/discovery-channel-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",DSTV
+https://tv.masoko.net/live/dstv/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",E KIDS
+https://tv.masoko.net/live/e-kids/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",VIASAT EPIC DRAMA
+https://tv.masoko.net/live/viasat-epic-drama-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",EUROSPORT 1
+https://tv.masoko.net/live/eurosport-1-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",EUROSPORT 2
+https://tv.masoko.net/live/eurosport-2-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",EURONEWS BULGARIA
+https://tv.masoko.net/live/euronews-bulgaria-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",EVROKOM
+https://tv.masoko.net/live/evrokom-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",FOLKLOR TV
+https://tv.masoko.net/live/folklor-tv/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",FOOD NETWORK
+https://tv.masoko.net/live/food-network-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",STAR CRIME
+https://tv.masoko.net/live/star-crime-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",STAR CHANNEL
+https://tv.masoko.net/live/star-channel-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",STAR LIFE
+https://tv.masoko.net/live/star-life-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",ID XTRA
+https://tv.masoko.net/live/id-xtra-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",KANAL 3
+https://tv.masoko.net/live/kanal-3/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",KINO NOVA
+https://tv.masoko.net/live/kino-nova-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",MAX ONE
+https://tv.masoko.net/live/max-one-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",MAX SPORT 1
+https://tv.masoko.net/live/max-sport-1-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",MAX SPORT 2
+https://tv.masoko.net/live/max-sport-2-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",MAX SPORT 3
+https://tv.masoko.net/live/max-sport-3-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",MAX SPORT 4
+https://tv.masoko.net/live/max-sport-4-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",NAT GEO
+https://tv.masoko.net/live/nat-geo-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",NAT GEO WILD
+https://tv.masoko.net/live/nat-geo-wild-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",NICK JR
+https://tv.masoko.net/live/nick-jr/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",NICKELODEON
+https://tv.masoko.net/live/nickelodeon/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",NICKTOONS
+https://tv.masoko.net/live/nicktoons/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",NOVA NEWS
+https://tv.masoko.net/live/nova-news-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",NOVA SPORT
+https://tv.masoko.net/live/nova-sport-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",PLANETA FOLK
+https://tv.masoko.net/live/planeta-folk/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",PLANETA
+https://tv.masoko.net/live/planeta-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",RING BG
+https://tv.masoko.net/live/ring-bg-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",RODINA TV
+https://tv.masoko.net/live/rodina-tv/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",SKAT
+https://tv.masoko.net/live/skat/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",THE VOICE
+https://tv.masoko.net/live/the-voice-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",TIANKOV TV
+https://tv.masoko.net/live/tiankov-tv/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",TLC
+https://tv.masoko.net/live/tlc/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",TRAVEL CHANNEL
+https://tv.masoko.net/live/travel-channel-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",TRAVEL TV
+https://tv.masoko.net/live/travel-tv/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",VIASAT EXPLORE
+https://tv.masoko.net/live/viasat-explore-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",VIASAT KINO
+https://tv.masoko.net/live/viasat-kino/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",VTK
+https://tv.masoko.net/live/vtk/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",24 KITCHEN
+https://tv.masoko.net/live/24-kitchen-hd/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",AXN
+https://tv.masoko.net/live/axn/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",AXN BLACK
+https://tv.masoko.net/live/axn-black/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",AXN WHITE
+https://tv.masoko.net/live/axn-white/index.m3u8
+#EXTINF:-1 group-title="Българска телевизия",BLOOMBERG TV
+https://tv.masoko.net/live/bloomberg-tv-hd/index.m3u8
