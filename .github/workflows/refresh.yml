@@ -1,0 +1,38 @@
+name: Refresh bTV playlist
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/refresh.yml']
+permissions:
+  contents: write
+concurrency: refresh-playlist
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read and validate bTV stream
+        shell: python
+        run: |
+          from html import unescape
+          from pathlib import Path
+          import re
+          from urllib.request import urlopen
+
+          with urlopen('https://www.seirsanduk.us/btv-hd-online', timeout=20) as page:
+              body = page.read().decode()
+          stream = unescape(re.search(r'https://[^"\s<>]+\.m3u8[^"\s<>]*', body)[0])
+          with urlopen(stream, timeout=20) as response:
+              if not response.readline().strip() == b'#EXTM3U':
+                  raise ValueError('Invalid HLS playlist')
+          Path('playlist.m3u').write_text('#EXTM3U\n#EXTINF:-1,bTV\n' + stream + '\n')
+      - name: Publish playlist
+        run: |
+          git add playlist.m3u
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh bTV playlist'
+            git push
+          fi
